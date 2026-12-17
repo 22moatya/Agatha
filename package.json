@@ -1,0 +1,46 @@
+{
+  "name": "Agatha hotel-booking-api",
+  "version": "1.0.0",
+  "description": "REST API for hotel booking with room availability, card deposits (Kashier), reviews and an admin dashboard",
+  "private": true,
+  "main": "src/server.js",
+  "keywords": ["nodejs", "express", "mongodb", "rest-api", "hotel-booking", "jwt", "kashier"],
+  "author": "Mostafa Attia",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/22moatya/hotel-booking-api.git"
+  },
+  "bugs": { "url": "https://github.com/22moatya/hotel-booking-api/issues" },
+  "homepage": "https://github.com/22moatya/hotel-booking-api#readme",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "create-admin": "node src/scripts/createAdmin.js",
+    "seed": "node src/scripts/seed.js",
+    "check": "node scripts/check.js",
+    "lint": "eslint src scripts"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.11.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.2",
+    "morgan": "^1.12.1",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "nodemon": "^3.1.14"
+  }
+}

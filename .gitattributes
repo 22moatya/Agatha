@@ -1,0 +1,2 @@
+# Normalize line endings (the project is developed on Windows)
+* text=auto eol=lf
